@@ -11,10 +11,10 @@ import {
 } from 'lucide-react'
 
 const skills = [
+  { title: 'AI & Emerging Tech', items: ['Machine Learning', 'LLMs', 'NLP', 'RAG', 'Agentic AI'] },
   { title: 'Mobile Development', items: ['Android', 'Kotlin', 'Java', 'React Native', 'MVVM / MVP'] },
   { title: 'Frontend Development', items: ['React', 'JavaScript', 'HTML', 'CSS', 'Responsive UI'] },
   { title: 'Backend & APIs', items: ['Python', 'Flask', 'FastAPI', 'REST APIs', 'SQL'] },
-  { title: 'AI & Emerging Tech', items: ['Machine Learning', 'LLMs', 'NLP', 'RAG', 'Agentic AI'] },
   { title: 'Tools & Practices', items: ['Git', 'Docker', 'Firebase', 'Agile', 'TDD'] },
 ]
 
@@ -329,10 +329,10 @@ function App() {
                 <p className="eyebrow justify-center">LET'S CONNECT</p>
                 <h2 className="mx-auto mt-4 max-w-2xl font-display text-4xl font-semibold tracking-tight sm:text-5xl">Have a good idea? <span className="text-gradient">Let's build it.</span></h2>
                 <p className="mx-auto mt-5 max-w-xl leading-7 text-slate-400">I'm open to discussing software engineering roles, freelance projects and opportunities to build useful products.</p>
-                <a href="mailto:tarunasharma.sharma07@example.com" className="button-primary mt-8">Say hello <Mail size={16} /></a>
+                <a href="mailto:tarunasharma.sharma07@gmail.com" className="button-primary mt-8">Say hello <Mail size={16} /></a>
                 <div className="mt-8 flex justify-center gap-6 text-slate-400">
                   <a className="hover:text-white" href="https://github.com/tarunasharma03" target="_blank" rel="noreferrer" aria-label="GitHub"><Github size={20} /></a>
-                  <a className="hover:text-white" href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={20} /></a>
+                  <a className="hover:text-white" href="https://www.linkedin.com/in/taruna-s-b51b2a54/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><Linkedin size={20} /></a>
                 </div>
               </div>
             </div>
